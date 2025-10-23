@@ -1,2 +1,2 @@
-# Anime-Lovers-Associatio
+# Anime-Lovers-Association
 anime lovers alowed
